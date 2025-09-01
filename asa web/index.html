@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ekonomi Pendidikan</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #ffe3ed;
+      padding: 15px 40px;
+    }
+
+    header .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      color: #d83a56;
+    }
+
+    header .logo img {
+      width: 40px;
+      height: 40px;
+    }
+
+    header nav ul {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    header nav ul li a {
+      text-decoration: none;
+      color: #333;
+    }
+
+    /* Hero */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #f8c9e2;
+      padding: 40px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h2 {
+      margin-bottom: 15px;
+    }
+
+    .hero-text p {
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    .hero-text button {
+      background: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    .hero-img img {
+      width: 200px;
+    }
+
+    /* Artikel */
+    .artikel {
+      padding: 30px;
+    }
+
+    .artikel h3 {
+      margin-bottom: 15px;
+    }
+
+    .card {
+      margin-bottom: 15px;
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .card img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .card a {
+      text-decoration: none;
+      color: #000;
+    }
+
+    /* Review */
+    .review {
+      padding: 30px;
+    }
+
+    .box {
+      background: #fbd9eb;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    /* Sign In */
+    .signin {
+      background: #f8c9e2;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .signin h2 {
+      margin-bottom: 20px;
+    }
+
+    .signin form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 300px;
+      margin: auto;
+    }
+
+    .signin input {
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .signin button {
+      padding: 10px;
+      background: #fff;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#">Masalah</a></li>
+        <li><a href="#">Tampak</a></li>
+        <li><a href="#">Akar</a></li>
+        <li><a href="#">Solusi</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Masa Depan Pendidikan yang Berkelanjutan</h2>
+      <p>Meningkatkan kualitas pendidikan melalui pemahaman ekonomi yang lebih baik untuk masa depan yang berkelanjutan</p>
+    </div>
+    <div class="hero-img">
+      <img src="gambar depan.png" alt="Pendidikan">
+    </div>
+  </section>
+
+  <!-- Artikel -->
+  <section class="artikel">
+    <h3>Artikel Terkait</h3>
+    <div class="card">
+      <img src="berita 1.png" alt="Artikel 1">
+      <a href="https://lifestyle.kompas.com/read/2025/06/21/140500420/faktor-ekonomi-jadi-penghambat-pendidikan-pentingnya-rencana-keuangan" target="_blank">
+        <h4>Faktor Ekonomi Jadi Penghambat Pendidikan, Pentingnya Rencana Keuangan</h4>
+        <p>21 Juni 2025 - Kompas.com</p>
+      </a>
+    </div>
+    <div class="card">
+      <img src="berita 2.png" alt="Artikel 2">
+      <a href="https://kumparan.com/anggun-permata-1729502551885158748/dampak-krisis-ekonomi-dan-kemiskinan-terhadap-kualitas-pendidikan-di-burundi-23lfJtDBMhm" target="_blank">
+        <h4>Dampak Krisis Ekonomi dan Kemiskinan Terhadap Kualitas Pendidikan di Burund</h4>
+        <p>29 Mei 2024 - Kumparan.com</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- Review -->
+  <section class="review">
+    <div class="box">
+      <p><b>Nama:</b> Andini Putri<br>
+      ⭐⭐⭐⭐☆<br>
+      "Website ini sangat membantu saya memahami hubungan antara ekonomi dan pendidikan. Desainnya sederhana, ilustrasi menarik, namun kontennya masih perlu diperbanyak agar lebih kaya informasi"</p>
+    </div>
+    <div class="box">
+      <p><b>Nama:</b> Budi Santoso<br>
+      ⭐⭐⭐⭐⭐<br>
+      "Sebagai orang tua, saya sangat terbantu dengan penjelasan tentang rencana keuangan pendidikan. Navigasi mudah dan tampilannya ramah pengguna."</p>
+    </div>
+  </section>
+
+  <!-- Sign In -->
+  <section class="signin">
+    <h2>SIGN IN</h2>
+    <form>
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Sign in</button>
+    </form>
+  </section>
+</body>
+</html>
